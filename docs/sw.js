@@ -1,5 +1,5 @@
 // 一度ひらけば 通信がなくても 一覧は見られる（つながる時は いつも新しい版を取りにいく）
-var CACHE = 'giga-park-bb981ec3c8';
+var CACHE = 'giga-park-8ecdac0a07';
 var FILES = ["./", "index.html", "apps.js", "manifest.json", "icon-180.png", "icon-192.png", "icon-512.png", "img/bunsu_hoshi.jpg", "img/groupchange.jpg"];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); }));
